@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30 23:59",
+ "updated": "2026-12-01 00:10",
  "source": "T-Invest",
  "quotes": {
   "SBER": {
-   "price": null,
-   "time": null,
-   "source": null,
+   "price": 287.71,
+   "time": "2026-11-30 23:49",
+   "source": "T-Invest",
    "future": 28967.0,
    "future_code": "SRZ6",
    "future_time": "2026-11-30 23:49"
