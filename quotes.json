@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-02 17:59",
+ "updated": "2026-12-02 18:21",
  "source": "T-Invest",
  "quotes": {
   "SBER": {
-   "price": 285.48,
-   "time": "2026-12-02 17:59",
-   "source": "T-Invest поток",
-   "future": 28736.0,
+   "price": 285.55,
+   "time": "2026-12-02 18:20",
+   "source": "T-Invest",
+   "future": 28748.0,
    "future_code": "SRZ6",
-   "future_time": "2026-12-02 17:58"
+   "future_time": "2026-12-02 18:19"
   },
   "GAZP": {
-   "price": 98.17,
-   "time": "2026-12-02 17:59",
-   "source": "T-Invest поток",
-   "future": 9885.0,
+   "price": 97.66,
+   "time": "2026-12-02 18:20",
+   "source": "T-Invest",
+   "future": 9829.0,
    "future_code": "GZZ6",
-   "future_time": "2026-12-02 17:58"
+   "future_time": "2026-12-02 18:19"
   },
   "ROSN": {
-   "price": 323.5,
-   "time": "2026-12-02 17:59",
-   "source": "T-Invest поток",
-   "future": 32589.0,
+   "price": 323.3,
+   "time": "2026-12-02 18:19",
+   "source": "T-Invest",
+   "future": 32569.0,
    "future_code": "RNZ6",
-   "future_time": "2026-12-02 17:58"
+   "future_time": "2026-12-02 18:20"
   },
   "VTBR": {
-   "price": 55.72,
-   "time": "2026-12-02 17:59",
-   "source": "T-Invest поток",
-   "future": 5606.0,
+   "price": 55.62,
+   "time": "2026-12-02 18:20",
+   "source": "T-Invest",
+   "future": 5599.0,
    "future_code": "VBZ6",
-   "future_time": "2026-12-02 17:58"
+   "future_time": "2026-12-02 18:20"
   },
   "T": {
-   "price": 279.68,
-   "time": "2026-12-02 17:59",
-   "source": "T-Invest поток",
-   "future": 2775.0,
+   "price": 279.14,
+   "time": "2026-12-02 18:20",
+   "source": "T-Invest",
+   "future": 2764.0,
    "future_code": "TBZ6",
-   "future_time": "2026-12-02 17:58"
+   "future_time": "2026-12-02 18:19"
   }
  },
- "desync_minutes": 0,
+ "desync_minutes": 1,
  "sync": "ok"
 }
